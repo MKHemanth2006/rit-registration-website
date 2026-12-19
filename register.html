@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Rajeev Institute of Technology</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="RIT logo"><span>Rajeev Institute of Technology<small>Hassan, Karnataka</small></span></a>
+  <button id="menuBtn" aria-label="Menu">&#9776;</button>
+  <nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="departments.html">Departments</a></li><li><a href="courses.html">Courses</a></li><li><a href="principal.html">Principal</a></li><li><a href="faculty.html">Faculty</a></li><li><a href="register.html" class="active">Register</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</header>
+<main>
+<h1>Student Registration</h1>
+<p class="center">Register for your preferred programme</p>
+<form id="regForm" action="register.php" method="post" enctype="multipart/form-data" novalidate>
+<label>Full Name<input type="text" name="name" placeholder="Enter your name" required maxlength="80"></label>
+<label>Email Address<input type="email" name="email" placeholder="Enter your email" required maxlength="100"></label>
+<label>Mobile Number<input type="tel" name="phone" required maxlength="10"></label>
+<label>Date of Birth<input type="date" name="dob" required></label>
+<label>Gender<select name="gender" required><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+<label>Department<select name="department" required><option value="">Choose your department</option><option>Computer Science &amp; Engineering</option><option>Information Science &amp; Engineering</option><option>Electronics &amp; Communication Engineering</option><option>Electrical &amp; Electronics Engineering</option><option>Civil Engineering</option><option>Mechanical Engineering</option><option>Computer Science &amp; Engineering (AI &amp; ML)</option><option>Artificial Intelligence &amp; Machine Learning</option><option>Artificial Intelligence &amp; Data Science</option><option>Computer Science &amp; Engineering (Cybersecurity)</option><option>Electronics Engineering (VLSI Design &amp; Technology)</option><option>Master of Business Administration (MBA)</option></select></label>
+<label>Course<select name="course" required><option value="">Select</option><option>B.E.</option><option>M.Tech</option><option>MBA</option></select></label>
+<label>Academic Year<select name="academic_year" required><option value="">Select</option><option>2026-27</option><option>2027-28</option></select></label>
+<label>Previous Qualification<select name="qualification" required><option value="">Select</option><option>SSLC (10th)</option><option>PUC / 12th</option><option>Diploma</option><option>B.E. / B.Tech</option><option>Other</option></select></label>
+<label>Address<textarea name="address" rows="3" required maxlength="300"></textarea></label>
+<label>Student Photograph (JPG or PNG, max 2 MB)<input type="file" name="photo" accept="image/jpeg,image/png" required></label>
+<img id="preview" alt="Photo preview" hidden>
+<p id="error" class="error" role="alert"></p>
+<button type="submit" class="btn">Register Now</button>
+</form>
+</main>
+<footer>
+  <p>Rajeev Institute of Technology, Plot 1-D, Growth Center, Industrial Area, B-M Bypass Road, Hassan, Karnataka - 573201</p>
+  <p>Admissions: 78926 91110 | info@rithassan.ac.in | <a href="https://www.instagram.com/rithsn_official/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.linkedin.com/school/rajeev-institute-of-technology-hassan/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://www.facebook.com/706825409397912/posts/803697766377342/" target="_blank" rel="noopener">Facebook</a></p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
